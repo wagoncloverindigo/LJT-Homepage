@@ -46,7 +46,7 @@ I am a first-year PhD candidate at the HKUST NLP Group, supervised by Professor 
 - Vision-Language Models
 - LLM Truthfulness and Interpretability
 
-## Contact
+## Contact Information
 
 - Email: [jliugi@connect.ust.hk](mailto:jliugi@connect.ust.hk)
 - GitHub: [Vicent0205](https://github.com/Vicent0205)
